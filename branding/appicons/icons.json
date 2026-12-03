@@ -1,0 +1,126 @@
+{
+  "defaultMonochrome": "@drawable/ic_monochrome",
+  "icons": [
+    {
+      "id": "default",
+      "title": "swgram",
+      "author": "swgram",
+      "resource": "ic_launcher",
+      "component": "DefaultIcon",
+      "round": true
+    },
+    {
+      "id": "beta",
+      "resource": "ic_launcher_beta",
+      "assetsOnly": true
+    },
+    {
+      "id": "winter",
+      "title": "swgram Winter",
+      "author": "swgram",
+      "component": "WinterIcon",
+      "availability": "winter"
+    },
+    {
+      "id": "monet",
+      "titleRes": "AppIconMonet",
+      "descriptionRes": "AppIconMonetInfo",
+      "background": "@color/ic_background_monet",
+      "foreground": "@drawable/ic_foreground_monet",
+      "monochrome": "none",
+      "availability": "monet",
+      "legacy": false,
+      "author": "swgram"
+    },
+    {
+      "id": "sw_white",
+      "title": "swgram Light",
+      "author": "swgram",
+      "component": "SwWhiteIcon"
+    },
+    {
+      "id": "sw_neon",
+      "title": "swgram Neon",
+      "author": "swgram",
+      "component": "SwNeonIcon"
+    },
+    {
+      "id": "sw_telegram",
+      "title": "Telegram",
+      "author": "swgram",
+      "component": "SwTelegramIcon"
+    },
+    {
+      "id": "sw_premium",
+      "title": "Telegram Premium",
+      "author": "swgram",
+      "component": "SwPremiumIcon"
+    },
+    {
+      "id": "sw_turbo",
+      "title": "Telegram Turbo",
+      "author": "swgram",
+      "component": "SwTurboIcon"
+    },
+    {
+      "id": "sw_aqua",
+      "title": "Telegram Aqua",
+      "author": "swgram",
+      "component": "SwAquaIcon"
+    },
+    {
+      "id": "sw_vintage",
+      "title": "Telegram Vintage",
+      "author": "swgram",
+      "component": "SwVintageIcon"
+    },
+    {
+      "id": "sw_black",
+      "title": "Telegram Black",
+      "author": "swgram",
+      "component": "SwBlackIcon"
+    },
+    {
+      "id": "sw_100gram",
+      "title": "100GRAM",
+      "author": "swgram",
+      "component": "Sw100gramIcon"
+    },
+    {
+      "id": "sw_miligram",
+      "title": "MiliGram",
+      "author": "swgram",
+      "component": "SwMiligramIcon"
+    },
+    {
+      "id": "sw_kilogram",
+      "title": "KiloGram",
+      "author": "swgram",
+      "component": "SwKilogramIcon"
+    },
+    {
+      "id": "sw_codegram",
+      "title": "CodeGram",
+      "author": "swgram",
+      "component": "SwCodegramIcon"
+    },
+    {
+      "id": "sw_givegram",
+      "title": "GiveGram",
+      "author": "swgram",
+      "component": "SwGivegramIcon"
+    },
+    {
+      "id": "sw_hahagram",
+      "title": "hahagram",
+      "author": "swgram",
+      "component": "SwHahagramIcon"
+    },
+    {
+      "id": "sw_notgram",
+      "title": "NotGram",
+      "author": "swgram",
+      "component": "SwNotgramIcon"
+    }
+  ]
+}
